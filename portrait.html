@@ -77,24 +77,24 @@
             }
             /* Reserve the same space across transitions, below both calendar panels. */
             body:not(.art-only) .scenery {
-                position: relative; order: 1; flex: 1 0 140px; height: auto;
-                margin-top: 6px;
+                position: relative; order: 1; flex: 1 0 64vw; height: auto;
+                margin-top: -3vw;
             }
             body:not(.art-only) .scenery::before {
-                content: ""; position: fixed; inset: -30px;
-                background: var(--wash, none) center / cover;
-                filter: blur(24px); opacity: .68;
+                content: ""; position: fixed; inset: 0;
+                background: var(--wash, none) right top / cover;
+                opacity: .86;
             }
             body:not(.art-only) .scenery img:is([src*="-ink."],[src*="-festive."]) {
-                position: absolute; object-fit: contain; object-position: center;
-                -webkit-mask-image: linear-gradient(transparent, black 6%, black 94%, transparent);
-                mask-image: linear-gradient(transparent, black 6%, black 94%, transparent);
+                position: absolute; object-fit: cover; object-position: 40% center;
+                -webkit-mask-image: linear-gradient(transparent, black 12%, black 92%, transparent);
+                mask-image: linear-gradient(transparent, black 12%, black 92%, transparent);
             }
             body:not(.art-only) .scenery:has(.visible:is([src*="-ink."],[src*="-festive."]))::after {
                 background: none;
             }
         }
-        @media (orientation: portrait) and (max-width: 600px) and (max-height: 810px) {
+        @media (orientation: portrait) and (max-width: 600px) and (max-height: 875px) {
             body { padding-top: 7px; }
             .card { padding-top: 10px; }
             .time, .badge-label { margin: 2px 0; }
